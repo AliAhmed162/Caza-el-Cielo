@@ -1,0 +1,74 @@
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+
+Caza el Cielo (Demo 1)
+Copyright (c) 2026 Ali Ahmed. All Rights Reserved.
+
+Author / Copyright Holder: Ali Ahmed
+Contact:
+  - Academic Email: 320240162@ejust.edu.eg
+  - Personal Email: aliahmed1620062@gmail.com
+
+===============================================================================
+1. OWNERSHIP & PROPRIETARY RIGHTS (GAME & ORIGINAL CODE)
+===============================================================================
+This software, game design, original C++ source code, gameplay systems, HUD,
+configuration files, compiled binaries, and packaged builds ("the Game") are
+the exclusive intellectual property of Ali Ahmed.
+
+THIS GAME IS NOT OPEN SOURCE AND IS NOT FREE TO USE, COPY, OR REDISTRIBUTE.
+
+This repository and its accompanying builds are published strictly for
+academic project submission, grading, portfolio showcase, and demonstration
+purposes only.
+
+Without prior explicit written permission from Ali Ahmed, you are STRICTLY
+PROHIBITED from:
+  - Copying, cloning for reuse, modifying, adapting, or creating derivative
+    works from the source code, levels, or builds;
+  - Redistributing, sublicensing, publishing, mirroring, or sharing the Game
+    or any of its files on any platform;
+  - Using any part of the Game or source code in personal, academic, or
+    commercial projects;
+  - Reverse engineering, decompiling, or extracting assets from compiled
+    binaries or packaged `.pak` / `.ucas` archives.
+
+Limited Viewing Permission:
+Instructors, evaluators, and viewers may view the repository and run the
+official packaged demo build solely for personal inspection, playtesting, and
+academic evaluation. No other rights or licenses are granted, expressly or by
+implication.
+
+===============================================================================
+2. THIRD-PARTY ASSETS & ENGINE RIGHTS PROTECTION
+===============================================================================
+This project is built with Unreal Engine 5.8 and incorporates licensed
+third-party 3D environments, character models, weapons, animations, audio,
+and visual effects obtained via Epic Games / Fab, including but not limited to:
+  - Unreal Engine 5.8 (Copyright Epic Games, Inc.)
+  - Scrapopolis - Steampunk Village
+  - Indoor Shooting Range
+  - FPS Weapon Bundle
+  - Military Mercenary Bandit
+  - Advanced Companion Drone System | AI & Multiplayer
+- Free Animation Library (Voxel Vision)
+  - Voyager: Cover System
+
+All third-party engine components and assets remain the sole intellectual
+property of their respective creators and copyright holders and are governed
+by the Unreal Engine End User License Agreement (EULA) and the Fab Standard
+License.
+
+No raw third-party source assets are distributed in this Git repository, and
+extracting, ripping, redistributing, or reusing any third-party asset from
+any packaged release build is strictly prohibited and violates both this
+notice and the original creators' licenses.
+
+===============================================================================
+3. NO WARRANTY
+===============================================================================
+THE GAME IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
+
+For permission requests or inquiries, contact Ali Ahmed at:
+  320240162@ejust.edu.eg  |  aliahmed1620062@gmail.com
